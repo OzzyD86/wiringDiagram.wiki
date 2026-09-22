@@ -1,0 +1,9 @@
+There are five main components
+
+{| class="wikitable" style="margin:auto" |+ Caption text |- ! Human Name !! Internal Name !! Operation 
+|- | Device || Example || Example 
+|- | Plug || Example || Example 
+|- | Wire || Example || Example 
+|- | Waypoint || Example || Example
+|- | Attachment || Example || Example  
+|}
