@@ -1,4 +1,4 @@
 There are five main components
 
-{| class="wikitable" style="margin:auto" |+ Caption text |- ! Human Name !! Internal Name !! Operation |- | Device || Device || The key part of the wiring diagram. An object representing anything from a socket, switch, plug, router, TV. Anything with wires coming in or out. |- | Plug || Example || Example 
+{| class="wikitable" style="margin:auto" |+ Caption text |- ! Human Name !! Internal Name !! Operation ! |- | Device || Device || The key part of the wiring diagram. An object representing anything from a socket, switch, plug, router, TV. Anything with wires coming in or out. |- | Plug || Example || Example 
 |- | Wire || Example || Example |- | Waypoint || Example || Example |- | Attachment || Example || Example |}
