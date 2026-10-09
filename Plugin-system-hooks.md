@@ -13,7 +13,7 @@
 * onWaypointNameSet
 * onWaypointEditComplete
 
-* onDeviceClick
+* [onDeviceClick](onDeviceClick)
 * onWireClick
 * onBridgeClick
 * onWaypointClick
