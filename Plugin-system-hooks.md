@@ -29,6 +29,7 @@
 * onFileLoad
 
 * onInitialise
+* onMenuSpawn
 * onUninitialise
 
 These are the hooks I'm expecting to add...
